@@ -1,0 +1,17 @@
+# Zig
+.zig-cache/
+zig-out/
+
+# Coordination among agents, local only
+.coordination/
+
+# Egress: files to fork or migrate elsewhere
+*.egress/
+
+# Local scratch and downloads
+local/
+var/
+
+# Editors and OS
+*~
+.DS_Store
